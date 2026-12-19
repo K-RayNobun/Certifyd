@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import { Landmark, GraduationCap } from 'lucide-react';
 import { useNavigate } from "react-router-dom";
 import asset from "../../assets/academic_hero.png";
 import { certifyd_backend } from "../../declarations/certifyd_backend";
@@ -70,7 +71,7 @@ export const Layout = () => {
           <div className="card-nft bg-[#0A2540] border-none text-white group relative overflow-hidden p-8 shadow-4xl">
              <div className="absolute top-0 right-0 w-64 h-64 bg-[#0066FF] blur-[100px] opacity-30"></div>
              <div className="h-64 mb-8 bg-white/5 border border-white/10 rounded-[32px] flex items-center justify-center relative overflow-hidden">
-                <span className="text-8xl relative z-10 filter drop-shadow-[0_0_30px_rgba(0,102,255,0.5)]">🏛️</span>
+                <Landmark className="text-[#0066FF] relative z-10 filter drop-shadow-[0_0_30px_rgba(0,102,255,0.5)]" size={110} strokeWidth={1.6} />
              </div>
              <h3 className="text-2xl font-black mb-4">Eternal Library</h3>
              <p className="text-blue-100/60 font-medium leading-relaxed mb-8">Built on the Internet Computer. Records are distributed across an unstoppable global network.</p>
@@ -159,7 +160,7 @@ export const Layout = () => {
           {/* Certificate 1 */}
           <div onClick={() => navigate('/login')} className="card-nft p-4 bg-white border-2 border-blue-50/50 hover:border-[#0066FF] transition-all shadow-3xl cursor-pointer group">
             <div className="h-72 bg-blue-50/40 rounded-[32px] mb-8 relative flex items-center justify-center overflow-hidden">
-               <div className="absolute top-6 left-6 pill-badge bg-white shadow-xl text-[#0066FF] z-10 font-black text-[10px] !py-2 !px-5">🏛️ UNIVERSITY</div>
+               <div className="absolute top-6 left-6 pill-badge bg-white shadow-xl text-[#0066FF] z-10 font-black text-[10px] !py-2 !px-5">UNIVERSITY</div>
                <img src={asset} alt="Cert" className="h-[80%] object-contain relative z-10 filter drop-shadow-2xl group-hover:scale-105 transition-transform duration-500" />
             </div>
             <div className="px-4 pb-4">
@@ -227,7 +228,7 @@ export const Layout = () => {
             {[1,2,3,4,5,6].map((i) => (
               <div key={i} onClick={() => navigate('/university')} className="flex flex-col items-center group cursor-pointer group">
                  <div className="w-24 h-24 md:w-32 md:h-32 bg-white/5 rounded-[48px] border border-white/5 shadow-2xl flex items-center justify-center mb-8 transition-all duration-700 group-hover:bg-[#0066FF]/20 group-hover:border-[#0066FF]/50 group-hover:-translate-y-6 group-hover:shadow-[0_40px_80px_rgba(0,102,255,0.3)]">
-                    <span className="text-5xl text-white group-hover:scale-125 transition-transform">🏛️</span>
+                    <GraduationCap className="text-white group-hover:scale-125 transition-transform" size={48} strokeWidth={1.8} />
                  </div>
                  <p className="font-black text-white text-[10px] tracking-[4px] uppercase opacity-0 group-hover:opacity-40 transition-all">Consort-00{i}</p>
               </div>

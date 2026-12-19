@@ -1,4 +1,5 @@
 import { useNavigate, useLocation } from "react-router-dom";
+import { GraduationCap, Landmark, Globe2, Lightbulb } from 'lucide-react';
 
 export const GlobalHeader = () => {
   const navigate = useNavigate();
@@ -29,14 +30,14 @@ export const GlobalHeader = () => {
               <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[280px] bg-white border-2 border-blue-50/50 shadow-[0_40px_80px_rgba(0,102,255,0.08)] rounded-[24px] overflow-hidden opacity-0 translate-y-4 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300">
                  <div className="p-4 flex flex-col gap-2">
                     <div onClick={() => navigate('/student')} className="flex items-center gap-4 p-4 rounded-xl hover:bg-blue-50 transition-colors group/item">
-                       <span className="text-2xl group-hover/item:scale-110 transition-transform">🎓</span>
+                       <GraduationCap size={22} className="text-[#0066FF] group-hover/item:scale-110 transition-transform" />
                        <div className="text-left">
                           <p className="text-[10px] text-[#0066FF] font-black uppercase tracking-[2px] mb-1">For Students</p>
                           <p className="text-[11px] text-[#0A2540] font-bold tracking-tight normal-case">Own your academic legacy</p>
                        </div>
                     </div>
                     <div onClick={() => navigate('/university')} className="flex items-center gap-4 p-4 rounded-xl hover:bg-blue-50 transition-colors group/item">
-                       <span className="text-2xl group-hover/item:scale-110 transition-transform">🏛️</span>
+                       <Landmark size={22} className="text-[#0066FF] group-hover/item:scale-110 transition-transform" />
                        <div className="text-left">
                           <p className="text-[10px] text-[#0066FF] font-black uppercase tracking-[2px] mb-1">For Institutions</p>
                           <p className="text-[11px] text-[#0A2540] font-bold tracking-tight normal-case">Mint credentials on ICP</p>
@@ -55,14 +56,14 @@ export const GlobalHeader = () => {
               <div className="absolute top-20 left-1/2 -translate-x-1/2 w-[280px] bg-white border-2 border-blue-50/50 shadow-[0_40px_80px_rgba(0,102,255,0.08)] rounded-[24px] overflow-hidden opacity-0 translate-y-4 pointer-events-none group-hover:opacity-100 group-hover:translate-y-0 group-hover:pointer-events-auto transition-all duration-300">
                  <div className="p-4 flex flex-col gap-2">
                     <div onClick={() => navigate('/about-us')} className="flex items-center gap-4 p-4 rounded-xl hover:bg-green-50 transition-colors group/item">
-                       <span className="text-2xl group-hover/item:scale-110 transition-transform">🌍</span>
+                       <Globe2 size={22} className="text-[#0066FF] group-hover/item:scale-110 transition-transform" />
                        <div className="text-left">
                           <p className="text-[10px] text-green-600 font-black uppercase tracking-[2px] mb-1">About Us</p>
                           <p className="text-[11px] text-[#0A2540] font-bold tracking-tight normal-case">The core protocol team</p>
                        </div>
                     </div>
                     <div onClick={() => navigate('/faq')} className="flex items-center gap-4 p-4 rounded-xl hover:bg-purple-50 transition-colors group/item">
-                       <span className="text-2xl group-hover/item:scale-110 transition-transform">💡</span>
+                       <Lightbulb size={22} className="text-[#0066FF] group-hover/item:scale-110 transition-transform" />
                        <div className="text-left">
                           <p className="text-[10px] text-purple-600 font-black uppercase tracking-[2px] mb-1">Help & FAQ</p>
                           <p className="text-[11px] text-[#0A2540] font-bold tracking-tight normal-case">Learn how Certifyd works</p>

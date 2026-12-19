@@ -24,7 +24,7 @@ const UniversitiesPage = () => {
                Take full cryptographic control of your students’ credentials. Mint official diplomas as secure, verifiable Soulbound Tokens on the Internet Computer.
             </p>
             <div className="flex flex-col sm:flex-row items-center gap-6 justify-center md:justify-start">
-               <button onClick={() => navigate('/signup')} className="py-5 px-10 bg-[#0A2540] hover:bg-[#0066FF] text-white rounded-full font-black text-[12px] tracking-[4px] uppercase transform hover:-translate-y-1 transition-all shadow-[0_20px_40px_rgba(10,37,64,0.3)]">
+               <button onClick={() => navigate('/signup')} className="py-5 px-10 bg-[#0066FF] hover:bg-[#0045B8] text-white rounded-full font-black text-[12px] tracking-[4px] uppercase transform hover:-translate-y-1 transition-all shadow-[0_20px_40px_rgba(10,37,64,0.3)]">
                   Join Consortium
                </button>
                <button onClick={() => navigate('/login')} className="py-5 px-10 bg-white border-2 border-gray-100 text-[#0A2540] hover:border-[#0A2540] rounded-full font-black text-[12px] tracking-[4px] uppercase transition-all">
@@ -159,7 +159,7 @@ const UniversitiesPage = () => {
                Lower your administrative overhead and protect your institution's reputation. Let's build the future of academic verifiable credentials together.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6 mb-24">
-               <button onClick={() => navigate('/signup')} className="py-6 px-16 bg-[#0A2540] hover:bg-[#0066FF] text-white rounded-full font-black text-[12px] tracking-[4px] uppercase hover:shadow-3xl transition-all shadow-xl">
+               <button onClick={() => navigate('/signup')} className="py-6 px-16 bg-[#0066FF] hover:bg-[#0045B8] text-white rounded-full font-black text-[12px] tracking-[4px] uppercase hover:shadow-3xl transition-all shadow-xl">
                   Request Private Demo
                </button>
                <button onClick={() => navigate('/about-us')} className="py-6 px-16 bg-white border-2 border-gray-100 text-[#0A2540] hover:border-[#0066FF] hover:text-[#0066FF] rounded-full font-black text-[12px] tracking-[4px] uppercase transition-all">

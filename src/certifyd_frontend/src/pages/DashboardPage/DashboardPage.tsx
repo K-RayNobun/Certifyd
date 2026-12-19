@@ -1,4 +1,5 @@
 import React, { useEffect, useState } from 'react';
+import { HelpCircle, Github, Wallet, BookOpen } from 'lucide-react';
 import Spinner from './../../components/Spinner';
 import { useNavigate } from "react-router-dom";
 import { certifyd_backend } from '../../declarations/certifyd_backend'; 
@@ -56,7 +57,7 @@ const DashboardPage = () => {
   const [protocolFee, setProtocolFee] = useState<string>("...");
 
   const fetchData = async () => {
-    if (!owner) return;
+    if (!owner) { setLoading(false); return; }
     try {
       setLoading(true);
       const [res, reqRes, userRes, feeRes] = await Promise.all([
@@ -129,8 +130,8 @@ const DashboardPage = () => {
                </div>
 
                <nav className="space-y-2">
-                  <button onClick={() => setSelectedItem(null)} className={`w-full text-left px-8 py-5 rounded-2xl flex items-center gap-4 font-black text-[10px] tracking-[4px] uppercase transition-all ${!selectedItem ? 'bg-[#0066FF] shadow-2xl' : 'bg-transparent hover:bg-white/5 text-white/50 hover:text-white'}`}>📜 Vault</button>
-                  <button onClick={() => navigate('/faq')} className="w-full text-left px-8 py-5 rounded-2xl bg-transparent flex items-center gap-4 hover:bg-white/5 font-black text-[10px] tracking-[4px] uppercase text-white/50 hover:text-white transition-all">❓ FAQ Hub</button>
+                  <button onClick={() => setSelectedItem(null)} className={`w-full text-left px-8 py-5 rounded-2xl flex items-center gap-4 font-black text-[10px] tracking-[4px] uppercase transition-all ${!selectedItem ? 'bg-[#0066FF] shadow-2xl' : 'bg-transparent hover:bg-white/5 text-white/50 hover:text-white'}`}><BookOpen size={16} /> Vault</button>
+                  <button onClick={() => navigate('/faq')} className="w-full text-left px-8 py-5 rounded-2xl bg-transparent flex items-center gap-4 hover:bg-white/5 font-black text-[10px] tracking-[4px] uppercase text-white/50 hover:text-white transition-all"><HelpCircle size={16} /> FAQ Hub</button>
                </nav>
 
                <div className="pt-6 mt-6 border-t border-white/5">
@@ -145,7 +146,7 @@ const DashboardPage = () => {
                      }} 
                      className={`w-full mb-3 text-left px-6 py-4 rounded-xl flex items-center justify-between gap-4 font-black text-[10px] tracking-[3px] uppercase transition-all shadow-md ${identities?.github ? 'bg-green-500/20 text-green-400 border border-green-500/20' : 'bg-[#24292e] hover:bg-black'}`}
                    >
-                      <span className="flex items-center gap-4"><span className="text-sm">🐙</span> {identities?.github || 'Link GitHub'}</span>
+                      <span className="flex items-center gap-4"><Github size={16} className="text-white/70" /> {identities?.github || 'Link GitHub'}</span>
                       {identities?.github && <span className="text-[8px] bg-green-500/20 px-2 py-1 rounded-md">Linked</span>}
                    </button>
                    <button 
@@ -158,7 +159,7 @@ const DashboardPage = () => {
                      }} 
                      className={`w-full text-left px-6 py-4 rounded-xl flex items-center justify-between gap-4 font-black text-[10px] tracking-[3px] uppercase transition-all border shadow-md ${identities?.wallet ? 'bg-orange-500/20 text-orange-400 border-orange-500/20 shadow-orange-500/5' : 'bg-white/5 text-white/50 border-white/5 hover:bg-white/10'}`}
                    >
-                      <span className="flex items-center gap-4"><span className="text-sm">🦊</span> {identities?.wallet ? `${identities.wallet.slice(0, 6)}...${identities.wallet.slice(-4)}` : 'Link Metamask'}</span>
+                      <span className="flex items-center gap-4"><Wallet size={16} className="text-white/70" /> {identities?.wallet ? `${identities.wallet.slice(0, 6)}...${identities.wallet.slice(-4)}` : 'Link Metamask'}</span>
                       {identities?.wallet && <span className="text-[8px] bg-orange-500/20 px-2 py-1 rounded-md text-orange-400">Mainnet</span>}
                    </button>
                </div>

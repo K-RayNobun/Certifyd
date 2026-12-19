@@ -106,15 +106,15 @@ export const SignupPage = () => {
                <div className="bg-gray-50 p-2 rounded-[32px] border-2 border-gray-100 flex gap-2 w-full max-w-md transition-all hover:shadow-lg">
                   <button 
                      onClick={() => setRole('student')}
-                     className={`flex-1 py-5 rounded-[24px] font-black text-[10px] tracking-[4px] uppercase transition-all flex flex-col items-center gap-1 ${role === 'student' ? 'bg-[#0A2540] text-white shadow-xl scale-[1.02]' : 'text-gray-400 hover:text-[#0A2540]'}`}
+                     className={`flex-1 py-5 rounded-[24px] font-black text-[10px] tracking-[4px] uppercase transition-all flex flex-col items-center gap-1 ${role === 'student' ? 'bg-[#0066FF] text-white shadow-xl scale-[1.02]' : 'text-gray-400 hover:text-[#0A2540]'}`}
                   >
-                     🎓 Student Node
+                     Student
                   </button>
                   <button 
                      onClick={() => setRole('institution')}
-                     className={`flex-1 py-5 rounded-[24px] font-black text-[10px] tracking-[4px] uppercase transition-all flex flex-col items-center gap-1 ${role === 'institution' ? 'bg-[#05111D] text-white shadow-xl scale-[1.02]' : 'text-gray-400 hover:text-[#05111D]'}`}
+                     className={`flex-1 py-5 rounded-[24px] font-black text-[10px] tracking-[4px] uppercase transition-all flex flex-col items-center gap-1 ${role === 'institution' ? 'bg-[#0066FF] text-white shadow-xl scale-[1.02]' : 'text-gray-400 hover:text-[#0A2540]'}`}
                   >
-                     🏛️ Institution Node
+                     Institution
                   </button>
                </div>
             </div>
@@ -172,7 +172,7 @@ export const SignupPage = () => {
                <div className="pt-8">
                   <button 
                     disabled={isLoading}
-                    className={`w-full py-8 text-white rounded-[48px] font-black text-[12px] tracking-[6px] uppercase shadow-4xl transition-all active:scale-95 flex items-center justify-center gap-6 group ${role === 'institution' ? 'bg-[#05111D] hover:bg-black' : 'bg-[#0A2540] hover:bg-[#0066FF]'}`}
+                    className={`w-full py-8 text-white rounded-[48px] font-black text-[12px] tracking-[6px] uppercase shadow-4xl transition-all active:scale-95 flex items-center justify-center gap-6 group ${'bg-[#0066FF] hover:bg-[#0045B8]'}`}
                   >
                      {isLoading ? "Minting Principal..." : (
                         <>

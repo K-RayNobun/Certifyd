@@ -1,4 +1,5 @@
 import { useNavigate } from "react-router-dom";
+import { Briefcase, Globe2, ShieldAlert } from 'lucide-react';
 import { GlobalHeader } from "../../components/GlobalHeader";
 
 export const StudentPage = () => {
@@ -26,7 +27,7 @@ export const StudentPage = () => {
             
             <div className="card-nft p-1 shadow-2xl hover:-translate-y-4 transition-transform duration-700 bg-gradient-to-br from-white to-gray-50 rotate-[-2deg]">
                <div className="bg-white rounded-[38px] p-10 h-full border-2 border-blue-50/50 flex flex-col justify-center text-center">
-                  <div className="text-4xl mb-6">💼</div>
+                  <div className="mb-6 text-[#0066FF]"><Briefcase size={40} strokeWidth={2.2} /></div>
                   <h3 className="text-2xl font-black text-[#0A2540] leading-tight font-Clash">
                      How would you prove to a recruiter your diploma is authentic?
                   </h3>
@@ -36,7 +37,7 @@ export const StudentPage = () => {
             <div className="card-nft p-1 shadow-3xl hover:-translate-y-6 transition-transform duration-700 bg-gradient-to-b from-blue-50 to-white z-10 scale-105">
                <div className="bg-white rounded-[38px] p-12 h-full border-2 border-blue-100 flex flex-col justify-center text-center relative overflow-hidden">
                   <div className="absolute top-0 right-0 w-32 h-32 bg-blue-400 blur-[80px] opacity-20"></div>
-                  <div className="text-5xl mb-6 relative z-10">🌍</div>
+                  <div className="mb-6 relative z-10 text-[#0066FF]"><Globe2 size={48} strokeWidth={2.2} /></div>
                   <h3 className="text-3xl font-black text-[#0A2540] leading-tight font-Clash relative z-10">
                      Can you access your official records instantly from anywhere?
                   </h3>
@@ -45,7 +46,7 @@ export const StudentPage = () => {
 
             <div className="card-nft p-1 shadow-2xl hover:-translate-y-4 transition-transform duration-700 bg-gradient-to-bl from-white to-gray-50 rotate-[2deg]">
                <div className="bg-white rounded-[38px] p-10 h-full border-2 border-blue-50/50 flex flex-col justify-center text-center">
-                  <div className="text-4xl mb-6">🚨</div>
+                  <div className="mb-6 text-[#0066FF]"><ShieldAlert size={40} strokeWidth={2.2} /></div>
                   <h3 className="text-2xl font-black text-[#0A2540] leading-tight font-Clash">
                      What happens to your proof if your university database is hacked?
                   </h3>

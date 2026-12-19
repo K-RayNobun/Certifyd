@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { Search } from 'lucide-react';
 import { GlobalHeader } from "../../components/GlobalHeader";
 
 type FAQItem = {
@@ -94,7 +95,7 @@ export const FAQPage = () => {
            <div className="relative group max-w-2xl mx-auto">
               <div className="absolute inset-x-[-15px] inset-y-[-15px] bg-blue-600/10 blur-3xl opacity-0 group-focus-within:opacity-100 transition-opacity"></div>
               <div className="relative flex items-center bg-white rounded-[32px] border-2 border-blue-50 shadow-3xl p-3 focus-within:border-[#0066FF] transition-all">
-                <span className="pl-6 text-2xl">🔍</span>
+                <Search className="pl-3" size={22} />
                 <input 
                   type="text" 
                   value={searchQuery}

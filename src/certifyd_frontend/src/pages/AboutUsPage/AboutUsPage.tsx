@@ -54,7 +54,7 @@ export const AboutUsPage = () => {
             <p className="text-xl text-gray-500 font-medium max-w-lg leading-relaxed mb-12">
                We are a cutting-edge protocol focused on the secure issuance, storage, and validation of Soulbound Tokens (SBTs) representing institutional achievements. Our decentralized platform accelerates trust.
             </p>
-            <button onClick={() => navigate('/signup')} className="py-6 px-12 bg-[#0A2540] hover:bg-[#0066FF] text-white rounded-full font-black text-[12px] tracking-[4px] uppercase shadow-2xl transition-all">
+            <button onClick={() => navigate('/signup')} className="py-6 px-12 bg-[#0066FF] hover:bg-[#0045B8] text-white rounded-full font-black text-[12px] tracking-[4px] uppercase shadow-2xl transition-all">
                Explore Protocol
             </button>
          </div>
@@ -238,7 +238,7 @@ export const AboutUsPage = () => {
             ) : (
                <form onSubmit={handleNewsletter} className="flex bg-gray-50 rounded-full p-2 border border-gray-200 focus-within:border-[#0066FF] transition-colors shadow-inner">
                   <input type="email" required value={newsletterEmail} onChange={e => setNewsletterEmail(e.target.value)} placeholder="your-id@certifyd.xyz" className="bg-transparent pl-4 text-xs font-bold w-full outline-none text-[#0A2540]" />
-                  <button type="submit" className="w-10 h-10 bg-[#0A2540] hover:bg-[#0066FF] text-white rounded-full flex items-center justify-center transition-colors font-black shadow-lg">
+                  <button type="submit" className="w-10 h-10 bg-[#0066FF] hover:bg-[#0045B8] text-white rounded-full flex items-center justify-center transition-colors font-black shadow-lg">
                      &rarr;
                   </button>
                </form>
