@@ -23,3 +23,7 @@ dist/
 
 # environment variables
 .env
+
+# keep the dev-safe mock that shadows generated declarations (needed for
+# static/CI builds; real dfx output still ignored via **/declarations/)
+!src/certifyd_frontend/src/declarations/certifyd_backend/index.js
